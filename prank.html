@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>King chujong</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        img {
+            max-width: 90%;
+            margin-top: 20px;
+            border: 3px solid white;
+            cursor: pointer;
+        }
+        #playBtn {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 20px;
+            cursor: pointer;
+            background-color: white;
+            color: black;
+            border: none;
+            border-radius: 10px;
+        }
+        #playBtn:hover {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>free WIFI😄</h1>
+
+    <img src="GORYL.webp" alt="Zdjęcie" id="obraz">
+
+    <div>
+        <button id="playBtn">PLAY 🎵</button>
+    </div>
+
+    <audio id="mojDzwiek">
+        <source src="MALPA.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie obsługuje dźwięku.
+    </audio>
+
+    <script>
+        var audio = document.getElementById("mojDzwiek");
+        var btn = document.getElementById("playBtn");
+        var img = document.getElementById("obraz");
+
+        function odtworzDzwiek() {
+            audio.play();
+            btn.style.display = "none"; // ukrywa przycisk po kliknięciu
+        }
+
+        // Kliknięcie w obraz też odtwarza dźwięk
+        img.addEventListener("click", odtworzDzwiek);
+        btn.addEventListener("click", odtworzDzwiek);
+    </script>
+
+</body>
+</html>
+
+</html>
+
